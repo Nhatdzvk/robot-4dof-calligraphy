@@ -64,7 +64,7 @@ ros2-4dof-calligraphy-robot-main/
 
 | Thành viên | Trạng thái | Danh sách File / Thư mục được phân quyền |
 | :--- | :---: | :--- |
-| **Agent 1 (Gemini / Antigravity)** | `[DONE]` | **1. Giữ nguyên từ Giai đoạn 1:** `assets/cad_2d/*`, `assets/cad_3d/*`, `assets/meshes/*.stl`, `configs/robot_4dof_dh.yaml`, `assets/urdf/arm_4dof_calligraphy.urdf`, `scripts/export_and_verify_urdf.py`, `ros2_ws/src/robo_artist_ros2/*`<br/>**2. Đã hoàn thiện & nghiệm thu Giai đoạn 2 (`50/50` tư thế khớp URDF vs MJCF: sai số TCP `2.44e-13 mm`, sai số mô-men trọng lực `8.88e-16 N·m`, `ncon=0` ở tư thế Home):** `assets/mjcf/arm_4dof_calligraphy.xml`, `scripts/convert_urdf_to_mjcf.py`, `scripts/open_mujoco_viewer.py`, `README.md` |
+| **Agent 1 (Gemini / Antigravity)** | `[DONE]` | **1. Giữ nguyên từ Giai đoạn 1–2:** `assets/cad_2d/*`, `assets/cad_3d/*`, `assets/meshes/*.stl`, `configs/robot_4dof_dh.yaml`, `assets/urdf/arm_4dof_calligraphy.urdf`, `assets/mjcf/arm_4dof_calligraphy.xml`, `scripts/{export_and_verify_urdf,convert_urdf_to_mjcf,open_mujoco_viewer}.py`, `README.md`<br/>**2. Đã cập nhật theo yêu cầu trực tiếp của User (14/12/2026):** `outputs/ros2/figures/04_rqt_graph.png` (ảnh chụp `rqt_graph` chế độ `Nodes/Topics (all)`) |
 | **Agent 2 (Claude Code)** | `[STANDBY]` | Chờ giai đoạn điều khiển nâng cao hoặc `@review`. |
 | **Agent 3 (Codex / Kilo / Roo)** | `[DONE]` | Người dùng trực tiếp giao bổ sung `scripts/brush_demo.py` và `tests/test_brush_demo.py` cho ba bài thử chống sệ, tiếp xúc cọ–giấy và mực. Được cập nhật phân quyền và trạng thái trong `TEAM_SYNC.md`. |
 
